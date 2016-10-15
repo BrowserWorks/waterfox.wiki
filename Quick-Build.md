@@ -1,5 +1,3 @@
-# Quick Waterfox Build
-
 These instructions will allow you to create a quick Waterfox build.
 
 ## Setup:
