@@ -18,6 +18,8 @@ There are two types of changes which might be required to make your legacy exten
 
 [xiaoxiaoflood](https://github.com/xiaoxiaoflood) has ported some popular [legacy extensions](https://github.com/xiaoxiaoflood/firefox-scripts/tree/master/extensions) which are compatible with Waterfox 68.
 
+It's recommended to download and see the changes made for an idea how to port older add-ons to work with Waterfox 68. Complex ones such as Greasemonkey are a good start as they have plenty of changes made to work.
+
 To install them in Waterfox 68 Alpha:
 
 1. Download the XPI, e.g. S3Download -> s3download.xpi -> 'View Raw' or 'Download' button
