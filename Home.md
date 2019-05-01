@@ -12,7 +12,7 @@ There are two types of changes which might be required to make your legacy exten
 
 * All extensions need to be updated to reflect changes in Gecko, like renamed/replaced API calls, removed support for some XUL elements (need to use HTML elements now) and much more. 
 
-→ List of changes in core up to Gecko 68
+[→ List of changes in core up to Gecko 68](https://github.com/MrAlex94/Waterfox/wiki/List-of-changes-in-Gecko-up-to-version-68)
 
 ## Example of ported add-ons compatible with Waterfox 68.
 
