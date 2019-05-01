@@ -1,5 +1,7 @@
 This document tries to cover all the changes that may by needed to make add-ons compatible with Waterfox 68. If you find stuff that is no longer working but is not yet on this list, check in mozilla.dev.apps.thunderbird newsgroup or check Thunderbird's [communication channels](https://wiki.mozilla.org/Thunderbird/CommunicationChannels#If_you.27re_a_developer).
 
+Please also check the changes made from [Gecko 57 → Gecko 60](https://wiki.mozilla.org/Thunderbird/Add-ons_Guide_57), once again documented well by the Thunderbird team.
+
 The changes are grouped by category and are listed in the order the Thunderbird team became aware of them.
 
 ## Removed global Variables
