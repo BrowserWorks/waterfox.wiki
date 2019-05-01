@@ -18,7 +18,7 @@ There are two types of changes which might be required to make your legacy exten
 
 [xiaoxiaoflood](https://github.com/xiaoxiaoflood) has ported some popular [legacy extensions](https://github.com/xiaoxiaoflood/firefox-scripts/tree/master/extensions) which are compatible with Waterfox 68.
 
-It's recommended to download and see the changes made for an idea how to port older add-ons to work with Waterfox 68. Complex ones such as Greasemonkey are a good start as they have plenty of changes made to work.
+If you'd like to port an existing legacy extensions, it's a good place to start by downloading an already ported extension and seeing the changes made for an idea how to port older add-ons to work with Waterfox 68. A tool such as [WinMerge](http://winmerge.org/?lang=en) helps a lot. Complex ones such as Greasemonkey are a good starting point as it's a complex extension so you can see how changes were handled.
 
 To install them in Waterfox 68 Alpha:
 
