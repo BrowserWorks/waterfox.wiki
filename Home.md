@@ -13,3 +13,15 @@ There are two types of changes which might be required to make your legacy exten
 * All extensions need to be updated to reflect changes in Gecko, like renamed/replaced API calls, removed support for some XUL elements (need to use HTML elements now) and much more. 
 
 → List of changes in core up to Gecko 68
+
+## Example of ported add-ons compatible with Waterfox 68.
+
+[xiaoxiaoflood](https://github.com/xiaoxiaoflood) has ported some popular [legacy extensions](https://github.com/xiaoxiaoflood/firefox-scripts/tree/master/extensions) which are compatible with Waterfox 68.
+
+To install them in Waterfox 68 Alpha:
+
+1. Download the XPI, e.g. S3Download -> s3download.xpi -> 'View Raw' or 'Download' button
+2. Go to about:addons -> ⚙️ -> Install Add-on From File
+![Screenshot](http://i66.tinypic.com/t526a9.png)
+3. Accept permissions and you're done!
+![Screenshot](http://i64.tinypic.com/15wjrqq.jpg)
