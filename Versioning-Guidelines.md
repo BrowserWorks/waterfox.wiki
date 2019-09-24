@@ -24,7 +24,7 @@ Traditionally this would follow an incremental sequence based version of `X.Y.Z`
 
 Firefox is [now moving](https://hacks.mozilla.org/2019/09/moving-firefox-to-a-faster-4-week-release-cycle/) to a 4 week release cycle and it does not make sense for Waterfox to follow the current versioning scheme it has. As such, the next releases after 56.2.14 and 68.0b1 will follow the date versioning system of `YY.MM.X` where:
 
-`YY` = Last two digits of year of release  
+`YYYY` = Digits of year of release  
 `MM` = Two digits of the month of release  
 `X` = Hotfix  
 
@@ -32,8 +32,8 @@ Firefox is [now moving](https://hacks.mozilla.org/2019/09/moving-firefox-to-a-fa
 
 As of the next releases, Waterfox will have two separate channels, one focused on a legacy branch maintaining security and bug fixes and another branch focusing on keeping up to date with the modern web and a fully customisable web browser to go with it. The branches will be named as follows:
 
-### Waterfox Classic `YY.MM.X`
+### Waterfox Classic `YYYY.MM.X`
 This branch is the legacy branch.
 
-### Waterfox Current `YY.MM.X`
+### Waterfox Current `YYYY.MM.X`
 This branch will be the modern, feature updated branch.
