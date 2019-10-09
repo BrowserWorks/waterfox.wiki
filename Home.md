@@ -24,6 +24,4 @@ To install them in Waterfox 68 Alpha:
 
 1. Download the XPI, e.g. S3Download -> s3download.xpi -> 'View Raw' or 'Download' button
 2. Go to about:addons -> ⚙️ -> Install Add-on From File
-![Screenshot](http://i66.tinypic.com/t526a9.png)
 3. Accept permissions and you're done!
-![Screenshot](http://i64.tinypic.com/15wjrqq.jpg)
