@@ -105,8 +105,8 @@ All preference related XUL elements have been removed. If you have something lik
 {% code-tabs-item title="preferences.xul" %}
 ```markup
 <?xml version="1.0"?>
-<?xml-stylesheet type="text/css" href="chrome://global/skin/"?>
-<?xml-stylesheet type="text/css" href="chrome://messenger/skin/preferences/preferences.css"?>
+<?xml-stylesheet type="text/css" href="chrome://browser/skin/"?>
+<?xml-stylesheet type="text/css" href="chrome://browser/skin/preferences/preferences.css"?>
 <!DOCTYPE prefwindow SYSTEM "chrome://path/to/locale.dtd">
 
 <prefwindow 
@@ -146,8 +146,8 @@ it must be replaced by a `dialog` as follows:
 {% code-tabs-item title="preferences.xul" %}
 ```markup
 <?xml version="1.0"?>
-<?xml-stylesheet type="text/css" href="chrome://global/skin/"?>
-<?xml-stylesheet type="text/css" href="chrome://messenger/skin/preferences/preferences.css"?>
+<?xml-stylesheet type="text/css" href="chrome://browser/skin/"?>
+<?xml-stylesheet type="text/css" href="chrome://browser/skin/preferences/preferences.css"?>
 <!DOCTYPE dialog SYSTEM "chrome://path/to/locale.dtd">
 
 <dialog	
@@ -228,12 +228,11 @@ The XUL element `menulist` no longer supports the `editable` attribute. However,
 <?xml version="1.0"?>
 <?xml-stylesheet type="text/css" href="chrome://global/skin/global.css"?>
 <!-- New stylesheet needed: -->
-<?xml-stylesheet type="text/css" href="chrome://messenger/skin/menulist.css"?>
-<!-- Annoyingly, in Thunderbird 66, you want chrome://messenger/content/menulist.css. -->
+<?xml-stylesheet type="text/css" href="chrome://global/skin/menulist.css"?>
 
 <page xmlns="http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul">
   <!-- New script needed: -->
-  <script type="application/javascript" src="chrome://messenger/content/customElements.js"/>
+  <script type="application/javascript" src="chrome://global/content/customElements.js"/>
 
   <!-- Note the additional "is" attribute: -->
   <menulist is="menulist-editable" editable="true">
