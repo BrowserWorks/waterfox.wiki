@@ -4,7 +4,7 @@ Portions of this guide taken from [Building Firefox - Mozilla | MDN](https://dev
 
 ## Getting Ready
 
-To build Waterfox on Windows, you need a 64-bit version of Windows 7 or later and about 40 GB of free space on your hard drive. You can make sure your version of Windows is 64-bit on Windows 7 by right-clicking on “Computer” in your “Start” menu, clicking “Properties” and then “System”. On Windows 8.1 and Windows 10, right-clicking the “Windows” menu button and choosing “System” will show you the same information. You can alternatively press the “Windows” and “Pause Break” buttons simultaneously on your keyboard on any version of Windows.
+To build Waterfox on Windows, you need a `64-bit` version of `Windows 7` or later and about `40 GB` of free space on your hard drive. You can make sure your version of Windows is `64-bi`t on `Windows 7` by right-clicking on “Computer” in your “Start” menu, clicking “Properties” and then “System”. On `Windows 8.1` and `Windows 10`, right-clicking the “Windows” menu button and choosing “System” will show you the same information. You can alternatively press the “Windows” and “Pause Break” buttons simultaneously on your keyboard on any version of Windows.
 
 ## Visual Studio 2017
 
