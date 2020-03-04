@@ -94,6 +94,8 @@ Launch `start-shell.bat` and [clone](https://help.github.com/en/github/creating-
 
 Once the source code has been cloned, `cd` into the `Waterfox` directory and execute `./mach bootstrap`. I recommend setting up the environment for `2. Firefox for Desktop`. Artifact builds will not work properly. After bootstrap has finished setting up, feel free to start working on either the `Classic` or `Current` branch!
 
+I would recommend setting `rustup default 1.37.0-x86_64-pc-windows-msvc` as the default rust version before building to avoid build issues.
+
 Execute `./mach build` to start building Waterfox! After that, you should be done. 
 
 You can read the [Mozilla](https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Build_Instructions/Windows_Prerequisites#Details_and_troubleshooting) guide for troubleshooting issues.
