@@ -1,0 +1,39 @@
+For Waterfox based on Firefox 78 ESR and onwards, Windows builds are now done on Linux.
+
+## Build Environment
+
+Any sufficiently modern Linux environment should suffice. Ideally one using kernel `4.14` or later.
+
+The tool-chain used is one based on the tools built by Mozilla. The only differences are modifications to the `mingw-w64` headers to fix compilation of `WebRTC`. 
+
+### [DOWNLOAD TOOL-CHAIN](#)
+
+Based on:
+
+> [clangmingw.tar.zst](https://firefox-ci-tc.services.mozilla.com/api/index/v1/task/gecko.cache.level-3.toolchains.v3.linux64-clang-9-mingw-x64.latest/artifacts/public/build/clangmingw.tar.zst)
+> [rustc.tar.zst](https://firefox-ci-tc.services.mozilla.com/api/index/v1/task/gecko.cache.level-3.toolchains.v3.mingw32-rust-1.43.latest/artifacts/public/build/rustc.tar.zst)
+> [cbindgen.tar.xz](https://firefox-ci-tc.services.mozilla.com/api/index/v1/task/gecko.cache.level-3.toolchains.v3.linux64-cbindgen.latest/artifacts/public/build/cbindgen.tar.xz)
+> [nsis.tar.xz](https://firefox-ci-tc.services.mozilla.com/api/index/v1/task/gecko.cache.level-3.toolchains.v3.linux64-mingw32-nsis.latest/artifacts/public/build/nsis.tar.xz)
+> [fxc2.tar.xz](https://firefox-ci-tc.services.mozilla.com/api/index/v1/task/gecko.cache.level-3.toolchains.v3.linux64-mingw-fxc2-x86.latest/artifacts/public/build/fxc2.tar.xz)
+
+Extract the tool-chain using `tar --zstd -xf tooltool9.tar.zst` wherever you please. Typically the user home directory is used `~/tooltool9`.
+
+### Additional Packages
+
+You have the choice between using the bootstrap tool or manually installing the required packages via your distributions package manager.
+
+#### Bootstrap (Recommended 👍)
+
+`./mach bootstrap`
+
+⚠️ N.B. You will also need to install `upx` and `wine` via package manager as these aren't included in the bootstrapping process.
+
+#### Packages to install manually
+
+`autoconf2.13 build-essential nodejs python-setuptools unzip uuid zip python2.7 python2.7-dev upx wine`
+
+### Build
+
+To build, make sure you utilise the .mozconfig-mingw when building:
+
+`MOZCONFIG=.mozconfig-mingw ./mach build`
