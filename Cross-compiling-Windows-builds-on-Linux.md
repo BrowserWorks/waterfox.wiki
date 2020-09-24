@@ -1,6 +1,6 @@
 For Waterfox based on Firefox 78 ESR and onwards, Windows builds are now done on Linux.
 
-## Build Environment
+## ♻️ Environment
 
 Any sufficiently modern Linux environment should suffice. Ideally one using kernel `4.14` or later.
 
@@ -18,7 +18,7 @@ Based on:
 
 Extract the tool-chain using `tar --zstd -xf tooltool9.tar.zst` wherever you please. Typically the user home directory is used `$HOME/tooltool9`.
 
-### Additional Packages
+## 📦 Additional Packages
 
 You have the choice between using the bootstrap tool or manually installing the required packages via your distributions package manager.
 
@@ -32,7 +32,7 @@ You have the choice between using the bootstrap tool or manually installing the 
 
 `autoconf2.13 build-essential nodejs python-setuptools unzip uuid zip python2.7 python2.7-dev upx wine`
 
-### Build
+## 🏗 Build
 
 To build, make sure you utilise the .mozconfig-mingw when building:
 
