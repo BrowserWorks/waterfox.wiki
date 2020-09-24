@@ -34,6 +34,6 @@ You have the choice between using the bootstrap tool or manually installing the 
 
 ## 🏗 Build
 
-To build, make sure you utilise the .mozconfig-mingw when building:
+To build, make sure you utilise the correct configuration file when building:
 
 `MOZCONFIG=.mozconfig-mingw ./mach build`
