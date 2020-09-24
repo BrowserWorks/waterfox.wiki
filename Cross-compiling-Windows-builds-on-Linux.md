@@ -16,7 +16,7 @@ Based on:
 > [nsis.tar.xz](https://firefox-ci-tc.services.mozilla.com/api/index/v1/task/gecko.cache.level-3.toolchains.v3.linux64-mingw32-nsis.latest/artifacts/public/build/nsis.tar.xz)
 > [fxc2.tar.xz](https://firefox-ci-tc.services.mozilla.com/api/index/v1/task/gecko.cache.level-3.toolchains.v3.linux64-mingw-fxc2-x86.latest/artifacts/public/build/fxc2.tar.xz)
 
-Extract the tool-chain using `tar --zstd -xf tooltool9.tar.zst` wherever you please. Typically the user home directory is used `~/tooltool9`.
+Extract the tool-chain using `tar --zstd -xf tooltool9.tar.zst` wherever you please. Typically the user home directory is used `$HOME/tooltool9`.
 
 ### Additional Packages
 
