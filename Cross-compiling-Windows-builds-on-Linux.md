@@ -6,7 +6,7 @@ Any sufficiently modern Linux environment should suffice. Ideally one using kern
 
 The tool-chain used is one based on the tools built by Mozilla. The only differences are modifications to the `mingw-w64` headers to fix compilation of `WebRTC`. 
 
-### [DOWNLOAD TOOL-CHAIN](#)
+### [DOWNLOAD TOOL-CHAIN](https://cdn.waterfox.net/tools/tooltool9.tar.zst)
 
 Based on:
 
