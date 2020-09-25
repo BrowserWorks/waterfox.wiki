@@ -2,11 +2,12 @@
 
 This is for both the `classic` and `current` branch. Make sure to run `./mach boostrap` for _each_ branch before installing further requirements. 
 
-You will need to self build the following projects:
+It is recommended you use Ubuntu 20.04 for this. You will need to self build the following projects:
 
 * [osxcross](https://github.com/tpoechtrager/osxcross), making sure to also build `clang` using `./build_clang.sh`. Use the OS X 10.11 SDK for the general toolchain build. You may select whichever paths you like, as long as they are reflected in the `MOZCONFIG` you use. `OSXCROSS_PKG_CONFIG_USE_NATIVE_VARIABLES=1` environment variable must be used when building. It can be defined in the `MOZCONFIG`.
-* [libdmg-hfsplus](https://github.com/mozilla/libdmg-hfsplus.git). Note: You'll need [libssl1.0-devel](https://packages.debian.org/stretch/libssl1.0-dev) to build this, which may be a bit of a pain to get on newer distros.
-* [hfsprogs](https://aos.ion.nu/buildwiki/hfsprogs.html). Note: These instructions are for Debian, but you should be able to find similar for your distro.
+* [libdmg-hfsplus](https://github.com/vitamin-caig/libdmg-hfsplus).
+
+Install `hfsprogs` using `apt`.
 
 # `MOZCONFIG` Requirements
 
