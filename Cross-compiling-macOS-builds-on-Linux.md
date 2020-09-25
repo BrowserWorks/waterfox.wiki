@@ -8,7 +8,7 @@ It is recommended you use Ubuntu 20.04 for this. You will need to self build the
 * [libdmg-hfsplus](https://github.com/vitamin-caig/libdmg-hfsplus).
 
 Install the following with your package manager:
-`hfsprogs clang-9`
+`hfsprogs clang-9 libclang-9-dev`
 
 `rustup target add x86_64-apple-darwin` will also need to be added.
 
