@@ -7,7 +7,10 @@ It is recommended you use Ubuntu 20.04 for this. You will need to self build the
 * [osxcross](https://github.com/tpoechtrager/osxcross), making sure to also build `clang` using `./build_clang.sh`. Use the OS X 10.11 SDK for the general toolchain build. You may select whichever paths you like, as long as they are reflected in the `MOZCONFIG` you use. `OSXCROSS_PKG_CONFIG_USE_NATIVE_VARIABLES=1` environment variable must be used when building. It can be defined in the `MOZCONFIG`.
 * [libdmg-hfsplus](https://github.com/vitamin-caig/libdmg-hfsplus).
 
-Install `hfsprogs` using `apt`.
+Install the following with your package manager:
+`hfsprogs clang-9`
+
+`rustup target add x86_64-apple-darwin` will also need to be added.
 
 # `MOZCONFIG` Requirements
 
