@@ -13,7 +13,6 @@ Based on:
 > [clangmingw.tar.zst](https://firefox-ci-tc.services.mozilla.com/api/index/v1/task/gecko.cache.level-3.toolchains.v3.linux64-clang-9-mingw-x64.latest/artifacts/public/build/clangmingw.tar.zst)
 > [rustc.tar.zst](https://firefox-ci-tc.services.mozilla.com/api/index/v1/task/gecko.cache.level-3.toolchains.v3.mingw32-rust-1.43.latest/artifacts/public/build/rustc.tar.zst)
 > [cbindgen.tar.xz](https://firefox-ci-tc.services.mozilla.com/api/index/v1/task/gecko.cache.level-3.toolchains.v3.linux64-cbindgen.latest/artifacts/public/build/cbindgen.tar.xz)
-> [nsis.tar.xz](https://firefox-ci-tc.services.mozilla.com/api/index/v1/task/gecko.cache.level-3.toolchains.v3.linux64-mingw32-nsis.latest/artifacts/public/build/nsis.tar.xz)
 > [fxc2.tar.xz](https://firefox-ci-tc.services.mozilla.com/api/index/v1/task/gecko.cache.level-3.toolchains.v3.linux64-mingw-fxc2-x86.latest/artifacts/public/build/fxc2.tar.xz)
 
 Extract the tool-chain using `tar --zstd -xf tooltool9.tar.zst` wherever you please. Typically the user home directory is used `$HOME/tooltool9`.
@@ -29,6 +28,13 @@ You have the choice between using the bootstrap tool or manually installing the 
 ⚠️ N.B. You will also need to `apt install upx wine nsis p7zip-full` and `cargo install sccache` as these aren't included in the bootstrapping process.
 
 #### Packages to install manually
+
+Rust for `sccache`
+
+```
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+cargo install sccache
+```
 
 ```
 apt-get update && \
