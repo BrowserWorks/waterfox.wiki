@@ -26,7 +26,7 @@ You have the choice between using the bootstrap tool or manually installing the 
 
 `./mach bootstrap`
 
-⚠️ N.B. You will also need to `apt install upx wine nsis` as these aren't included in the bootstrapping process.
+⚠️ N.B. You will also need to `apt install upx wine nsis` and `cargo install sccache` as these aren't included in the bootstrapping process.
 
 #### Packages to install manually
 
