@@ -2,7 +2,7 @@ For Waterfox based on Firefox 78 ESR and onwards, Windows builds are now done on
 
 ## ♻️ Environment
 
-Any sufficiently modern Linux environment should suffice. Ideally one using kernel `4.14` or later.
+Any sufficiently modern Linux environment should suffice. Ideally one using kernel `4.14` or later. The below instructions are using Ubuntu 20.04.
 
 The tool-chain used is one based on the tools built by Mozilla. The only differences are modifications to the `mingw-w64` headers to fix compilation of `WebRTC`. 
 
