@@ -83,4 +83,4 @@ apt-get update && \
 
 To build, make sure you utilise the correct configuration file when building:
 
-`MOZCONFIG=.mozconfig-mingw ./mach build`
+`MOZCONFIG=.mozconfig-x86_64-w64-mingw32 ./mach build`
