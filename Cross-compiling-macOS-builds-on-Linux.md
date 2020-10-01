@@ -18,4 +18,4 @@ Make sure to also install `sccache` after `rust` is installed in the bootstrap w
 
 To build, make sure you utilise the correct configuration file when building:
 
-`MOZCONFIG=.mozconfig-osxcross ./mach build`
+`MOZCONFIG=.mozconfig-x86_64-apple-darwin ./mach build`
