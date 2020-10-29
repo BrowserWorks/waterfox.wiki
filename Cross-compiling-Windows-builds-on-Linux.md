@@ -2,7 +2,7 @@ For Waterfox based on Firefox 78 ESR and onwards, Windows builds are now done on
 
 ## ♻️ Environment
 
-Any sufficiently modern Linux environment should suffice. Ideally one using kernel `4.14` or later. The below instructions are using Ubuntu 20.04.
+Any sufficiently modern Linux environment should suffice. Ideally one using kernel `4.14` or later. The below instructions are using a Debian based distro.
 
 The tool-chain used is one based on the tools built by Mozilla. The only differences are modifications to the `mingw-w64` headers to fix compilation of `WebRTC`. 
 
@@ -29,9 +29,10 @@ You have the choice between using the bootstrap tool or manually installing the 
 
 #### Packages to install manually
 
-Rust for `sccache`
+Rust and `libssl-dev` for `sccache`
 
 ```
+sudo apt install libssl-dev
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 cargo install sccache
 ```
