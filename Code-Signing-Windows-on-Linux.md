@@ -1,6 +1,6 @@
-# 📝 Requirements
+# 📋 Requirements
 
-Using `Debian 10`, hardware token must be inserted at all times.
+Using `Debian 10`, hardware token must be inserted at all times. Based on [UEFI Secure Boot signing using a DigiCert eToken](https://www.ipxe.org/appnote/etoken). Instructions should be similar for a HSM, utilising `libsofthsm2` as seen [here](https://www.nxp.com/docs/en/application-note/AN12812.pdf#_OPENTOPIC_TOC_PROCESSING_d120e500).
 
 ### 🔐 SafeNet Authentication Client
 ```
