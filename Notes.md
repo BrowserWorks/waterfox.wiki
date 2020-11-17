@@ -1,2 +1,11 @@
 ### Simulate update
-`Services.prefs.getDefaultBranch(null).setCharPref("app.update.url", "https://aus.waterfox.net/update/test/update.xml")`
+
+> NB: The Browser Console command line (to execute JavaScript expressions) is disabled by default. To enable it set the `devtools.chrome.enabled` preference to true in `about:config`, or set the "Enable browser chrome and add-on debugging toolboxes" (Firefox 40 and later)  option in the developer tool settings.
+
+
+1. From the menu: select "Browser Console" from the Web Developer submenu in the Firefox Menu (or Tools menu if you display the menu bar or are on macOS).
+2. From the keyboard: press Ctrl+Shift+J (or Cmd+Shift+J on a Mac).
+
+
+After commit , you can test an update by doing the following in the browser console 
+`Services.prefs.getDefaultBranch(null).setCharPref("app.update.url.override", "https://aus.waterfox.net/update/test/update.xml")`
