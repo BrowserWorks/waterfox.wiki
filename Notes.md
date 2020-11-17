@@ -4,7 +4,7 @@
 
 
 1. From the menu: select "Browser Console" from the Web Developer submenu in the Firefox Menu (or Tools menu if you display the menu bar or are on macOS).
-2. From the keyboard: press Ctrl+Shift+J (or Cmd+Shift+J on a Mac).
+2. From the keyboard: press `Ctrl+Shift+J` (or `Cmd+Shift+J` on a Mac).
 
 
 After commit , you can test an update by doing the following in the browser console 
