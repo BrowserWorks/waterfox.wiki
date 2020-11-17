@@ -9,3 +9,8 @@
 
 After commit [274e767c24ed1](https://github.com/MrAlex94/Waterfox/commit/274e767c24ed1af7d56a7088490817040e3cb39d), you can test an update by doing the following in the browser console 
 `Services.prefs.getDefaultBranch(null).setCharPref("app.update.url.override", "https://aus.waterfox.net/update/test/update.xml")`
+
+Creating macOS Release
+
+MOZCONFIG=.mozconfig-aggressive ./mach build
+MOZCONFIG=.mozconfig-aggressive ./mach package
