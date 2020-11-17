@@ -7,5 +7,5 @@
 2. From the keyboard: press `Ctrl+Shift+J` (or `Cmd+Shift+J` on a Mac).
 
 
-After commit , you can test an update by doing the following in the browser console 
+After commit 274e767c24ed1, you can test an update by doing the following in the browser console 
 `Services.prefs.getDefaultBranch(null).setCharPref("app.update.url.override", "https://aus.waterfox.net/update/test/update.xml")`
