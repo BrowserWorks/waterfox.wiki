@@ -11,6 +11,12 @@ After commit [274e767c24ed1](https://github.com/MrAlex94/Waterfox/commit/274e767
 `Services.prefs.getDefaultBranch(null).setCharPref("app.update.url.override", "https://aus.waterfox.net/update/test/update.xml")`
 
 Creating macOS Release
-
+```
 MOZCONFIG=.mozconfig-aggressive ./mach build
 MOZCONFIG=.mozconfig-aggressive ./mach package
+```
+
+⚠️ Updating from Current -> G3, it seems users stick on the `aurora` channel. Must investigate how to put everyone on same update channel `default`.
+
+`https://www.waterfox.net/update/Waterfox/2020.10/aurora/Darwin/update.xml → 
+https://aus.waterfox.net/update/Waterfox/G3.0.0/en-US/aurora/Darwin%2020.1.0/ISET:SSE4_2,MEM:32768/default/default/update.xml`
