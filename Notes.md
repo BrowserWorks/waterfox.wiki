@@ -22,5 +22,9 @@ MOZCONFIG=.mozconfig-aggressive ./mach package
 
 ⚠️ Updating from Current -> G3, it seems users stick on the `aurora` channel. Must investigate how to put everyone on same update channel `default`.
 
+G3 + make sure to regex values we don't care about at the moment. Also, make sure to move both default and aurora to the same update XML.
+
 `https://www.waterfox.net/update/Waterfox/2020.10/aurora/Darwin/update.xml → 
 https://aus.waterfox.net/update/Waterfox/G3.0.0/en-US/aurora/Darwin%2020.1.0/ISET:SSE4_2,MEM:32768/default/default/update.xml`
+
+`https://www.waterfox.net/update/Waterfox/2020.10/aurora/WINNT/update.xml → https://aus.waterfox.net/update/Waterfox/G3.0.1/en-US/aurora/Windows_NT%2010.0.0.0.19042.630%20(x64)/ISET:SSE4_2,MEM:16383/default/default/update.xml?force=1
