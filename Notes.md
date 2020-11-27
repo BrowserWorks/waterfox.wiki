@@ -27,4 +27,6 @@ G3 + make sure to regex values we don't care about at the moment. Also, make sur
 `https://www.waterfox.net/update/Waterfox/2020.10/aurora/Darwin/update.xml → 
 https://aus.waterfox.net/update/Waterfox/G3.0.0/en-US/aurora/Darwin%2020.1.0/ISET:SSE4_2,MEM:32768/default/default/update.xml`
 
-`https://www.waterfox.net/update/Waterfox/2020.10/aurora/WINNT/update.xml → https://aus.waterfox.net/update/Waterfox/G3.0.1/en-US/aurora/Windows_NT%2010.0.0.0.19042.630%20(x64)/ISET:SSE4_2,MEM:16383/default/default/update.xml?force=1
+`https://www.waterfox.net/update/Waterfox/2020.10/aurora/WINNT/update.xml → https://aus.waterfox.net/update/Waterfox/G3.0.1/en-US/aurora/Windows_NT%2010.0.0.0.19042.630%20(x64)/ISET:SSE4_2,MEM:16383/default/default/update.xml?force=1`
+
+`https://aus.waterfox.net/update/Waterfox/G3.0.0/en-US/default/Linux%204.19.0-12-amd64%20(GTK%203.24.5%2Clibpulse%2012.2.0)/ISET:SSE4_2,MEM:16019/default/default/update.xml?force=1`
