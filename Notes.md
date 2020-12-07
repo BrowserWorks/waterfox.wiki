@@ -32,3 +32,14 @@ https://aus.waterfox.net/update/Waterfox/G3.0.0/en-US/aurora/Darwin%2020.1.0/ISE
 `https://aus.waterfox.net/update/Waterfox/G3.0.0/en-US/default/Linux%204.19.0-12-amd64%20(GTK%203.24.5%2Clibpulse%2012.2.0)/ISET:SSE4_2,MEM:16019/default/default/update.xml?force=1`
 
 Updates currently match all 'Linux ', 'Darwin ' etc - but ideally we want to check for version G3.X.X, then 'Linux ' then redirect for each. version.
+
+### macOS Quirk
+
+When building `Classic` on > macOS 10.15, the correct symlinks aren't created. Copy the following files:
+
+```
+cp objdir-classic/security/nss/lib/freebl/freebl_freebl3/libfreebl3.dylib objdir-classic/security/
+cp objdir-classic/security/nss/lib/ckfw/builtins/builtins_nssckbi/libnssckbi.dylib objdir-classic/security/
+cp objdir-classic/security/nss/lib/softoken/legacydb/legacydb_nssdbm3/libnssdbm3.dylib objdir-classic/security/
+cp objdir-classic/security/nss/lib/softoken/softoken_softokn3/libsoftokn3.dylib objdir-classic/security/
+```
