@@ -85,3 +85,48 @@ apt-get update && \
 To build, make sure you utilise the correct configuration file when building:
 
 `MOZCONFIG=.mozconfig-x86_64-w64-mingw32 ./mach build`
+
+## 🔑 Code Signing 
+
+Install SafeNet drivers.
+
+```
+wget https://www.globalsign.com/en/safenet-drivers/USB/10.7/Safenet_Linux_Installer_DEB_x64.zipunzip Safenet_Linux_Installer_DEB_x64.zip
+unzip Safenet_Linux_Installer_DEB_x64.zip
+sudo dpkg -i safenetauthenticationclient_10.7.77_amd64.deb
+sudo apt install osslcodesign libengine-pkcs11-openssl opensc libsofthsm2
+```
+
+Required files: `pkcs11.so` (libengine-pkcs11-openssl), `libeToken.so` (Safenet Authentication Client)
+
+Related: https://www.ipxe.org/appnote/etoken
+
+`pkcs11-tool --module libeToken.so --list-objects`
+
+```
+osslsigncode -pkcs11engine /usr/lib/x86_64-linux-gnu/engines-1.1/pkcs11.so \
+             -pkcs11module /usr/lib/libeToken.so -certs codesigning.crt \
+             -h sha256 -askpass -t http://timestamp.digicert.com \
+             -key f2a1e40059e62feb \
+             -in /home/alex/Waterfox/obj-x86_64-w64-mingw32/dist/waterfox/waterfox.exe -out /home/alex/Waterfox/obj-x86_64-w64-mingw32/dist/waterfox/waterfoxs.exe
+```
+
+## Create VFAT to use clang-cl
+
+Creating an empty file system.
+
+`dd if=/dev/zero of=fat.fs bs=1024 count=10485760`
+
+Size of FS is bs✖️count.
+
+Format the FS as VFAT.
+
+`sudo mkfs.vfat fat.fs`
+
+Mount the FS.
+
+`sudo mount -t vfat fat.fs /mnt/ -o rw,umask=0000`
+
+Copy files via [mcopy](https://stackoverflow.com/questions/22385189/add-files-to-vfat-image-without-mounting/29798605#29798605)
+
+`mcopy -i fat.fs {FILES} ::`
