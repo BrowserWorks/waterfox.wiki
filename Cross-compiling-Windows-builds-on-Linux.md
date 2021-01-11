@@ -129,4 +129,4 @@ Mount the FS.
 
 Copy files via [mcopy](https://stackoverflow.com/questions/22385189/add-files-to-vfat-image-without-mounting/29798605#29798605)
 
-`mcopy -i fat.fs {FILES} ::`
+`mcopy -s -i fat.fs {FILES} ::`
