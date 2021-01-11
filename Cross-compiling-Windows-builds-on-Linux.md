@@ -25,7 +25,7 @@ You have the choice between using the bootstrap tool or manually installing the 
 
 `./mach bootstrap`
 
-⚠️ N.B. You will also need to `apt install upx wine wine64-tools nsis p7zip-full` and `cargo install sccache` as these aren't included in the bootstrapping process.
+⚠️ N.B. You will also need to `apt install upx wine wine64-tools nsis p7zip-full` and `cargo install sccache` as these aren't included in the bootstrapping process. You will need to add a new rust target as well with `rustup target add x86_64-pc-windows-msvc`.
 
 #### Packages to install manually
 
