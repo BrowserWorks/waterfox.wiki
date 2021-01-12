@@ -94,7 +94,7 @@ Install SafeNet drivers.
 wget https://www.globalsign.com/en/safenet-drivers/USB/10.7/Safenet_Linux_Installer_DEB_x64.zipunzip Safenet_Linux_Installer_DEB_x64.zip
 unzip Safenet_Linux_Installer_DEB_x64.zip
 sudo dpkg -i safenetauthenticationclient_10.7.77_amd64.deb
-sudo apt install osslcodesign libengine-pkcs11-openssl opensc libsofthsm2
+sudo apt install osslsigncode libengine-pkcs11-openssl opensc libsofthsm2
 ```
 
 Required files: `pkcs11.so` (libengine-pkcs11-openssl), `libeToken.so` (Safenet Authentication Client)
