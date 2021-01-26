@@ -14,6 +14,13 @@ Services.prefs.getDefaultBranch(null).setCharPref("app.update.url.override", "ht
 Services.prefs.getDefaultBranch(null).setCharPref("app.update.url.override", "https://aus.waterfox.net/update/test/Linux/update.xml")
 ```
 
+For classic:
+```
+Services.prefs.getDefaultBranch(null).setCharPref("app.update.url", "https://aus.waterfox.net/update/old/test/win-classic/update.xml")
+Services.prefs.getDefaultBranch(null).setCharPref("app.update.url", "https://aus.waterfox.net/update/old/test/osx-classic/update.xml")
+Services.prefs.getDefaultBranch(null).setCharPref("app.update.url", "https://aus.waterfox.net/update/old/test/linux-classic/update.xml")
+```
+
 Creating macOS Release
 ```
 MOZCONFIG=.mozconfig-aggressive ./mach build
