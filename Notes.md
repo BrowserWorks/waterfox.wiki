@@ -50,3 +50,12 @@ cp objdir-classic/security/nss/lib/ckfw/builtins/builtins_nssckbi/libnssckbi.dyl
 cp objdir-classic/security/nss/lib/softoken/legacydb/legacydb_nssdbm3/libnssdbm3.dylib objdir-classic/security/
 cp objdir-classic/security/nss/lib/softoken/softoken_softokn3/libsoftokn3.dylib objdir-classic/security/
 ```
+
+When there is an XCode update, references may be unset and the build configurator may not pick up these changes and run with empty variables set, such as `STRIP=:`. 
+
+You should be able to fix this by running `sudo xcode-select --install`. If it says the command line tools are already installed, run
+
+```
+rm -rf /Library/Developer/CommandLineTools
+xcode-select --install
+```
