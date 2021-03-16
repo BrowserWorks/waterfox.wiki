@@ -54,7 +54,7 @@ Unable to patch from 58:
 > * Bug 1681268 
 > * Bug 1685420 
 
-Patches not applied from ESR68
+Patches not applied from ESR68 onward
 
 > * https://hg.mozilla.org/releases/mozilla-esr68/rev/8d45b6fe18e95aa6a0c73906d648c9c2ed71652d
 > * https://hg.mozilla.org/releases/mozilla-esr68/rev/16ef2c272cbf77343967a31c1ee48c1799653f05
