@@ -86,3 +86,12 @@ Patches not applied from ESR68
 > * https://github.com/mozilla/gecko-dev/commit/daf725461e87f7caccaad5d860bed951847573b2
 > * https://github.com/mozilla/gecko-dev/commit/7609539c64c76938f62337eb16ab39a09bdafbbf
 > * https://github.com/mozilla/gecko-dev/commit/f2674b07c1675d882fddbcf2801e2b3482be24a8
+> * https://hg.mozilla.org/releases/mozilla-esr68/rev/5f9ff1280e366fdc53d2d51856f3362b9d168437
+> * https://hg.mozilla.org/releases/mozilla-esr68/rev/b0fd38afeff7d0f7ac0e3c7b99ad5256ce3bb449
+> * https://hg.mozilla.org/releases/mozilla-esr68/rev/a1f1348c253ce75ba99d4d1ca573b0de8ad9e94a
+> * https://hg.mozilla.org/releases/mozilla-esr68/rev/29e0f41feada2b66484d700d544503cb61c12f18
+> * https://hg.mozilla.org/releases/mozilla-esr68/rev/45d7ff077528a63ae20590250e116d45581e9e1f
+> * https://hg.mozilla.org/releases/mozilla-esr68/rev/3394cb213d2dc60873c6181b50e66323a8e5e52b
+> * https://hg.mozilla.org/releases/mozilla-esr68/rev/1d43439c78e8fd7174c757fcf362c146cb40a100
+https://hg.mozilla.org/releases/mozilla-esr78/rev/70b9086b702c80e3a9f22a8cb7ac302f8d361bec
+https://hg.mozilla.org/releases/mozilla-esr78/rev/748f749fda1daddeee3f5b01c85b0b59261c15d4
