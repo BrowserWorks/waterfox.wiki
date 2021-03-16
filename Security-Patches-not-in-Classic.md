@@ -93,5 +93,5 @@ Patches not applied from ESR68
 > * https://hg.mozilla.org/releases/mozilla-esr68/rev/45d7ff077528a63ae20590250e116d45581e9e1f
 > * https://hg.mozilla.org/releases/mozilla-esr68/rev/3394cb213d2dc60873c6181b50e66323a8e5e52b
 > * https://hg.mozilla.org/releases/mozilla-esr68/rev/1d43439c78e8fd7174c757fcf362c146cb40a100
-https://hg.mozilla.org/releases/mozilla-esr78/rev/70b9086b702c80e3a9f22a8cb7ac302f8d361bec
-https://hg.mozilla.org/releases/mozilla-esr78/rev/748f749fda1daddeee3f5b01c85b0b59261c15d4
+> * https://hg.mozilla.org/releases/mozilla-esr78/rev/70b9086b702c80e3a9f22a8cb7ac302f8d361bec
+> * https://hg.mozilla.org/releases/mozilla-esr78/rev/748f749fda1daddeee3f5b01c85b0b59261c15d4
