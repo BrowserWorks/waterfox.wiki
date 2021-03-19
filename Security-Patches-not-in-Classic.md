@@ -95,3 +95,6 @@ Patches not applied from ESR68 onward
 > * https://hg.mozilla.org/releases/mozilla-esr68/rev/1d43439c78e8fd7174c757fcf362c146cb40a100
 > * https://hg.mozilla.org/releases/mozilla-esr78/rev/70b9086b702c80e3a9f22a8cb7ac302f8d361bec
 > * https://hg.mozilla.org/releases/mozilla-esr78/rev/748f749fda1daddeee3f5b01c85b0b59261c15d4
+> * https://hg.mozilla.org/releases/mozilla-esr78/rev/0383a8c82b7d1dadb6b9054420d28d35199e0adc (Code does not exist)
+> * https://hg.mozilla.org/releases/mozilla-esr78/rev/e657d09ce4140019b66efcb97f3c6d08034cacb9 (Requires nsIURIMutator)
+> * https://hg.mozilla.org/releases/mozilla-esr78/rev/dbfd477ed09853fa997da42f9cb6cc325f177956 (Code does not exist)
