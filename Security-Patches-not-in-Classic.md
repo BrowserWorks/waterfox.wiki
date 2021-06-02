@@ -102,3 +102,9 @@ Patches not applied from ESR68 onward
 > * https://hg.mozilla.org/releases/mozilla-esr78/rev/106fff71bae26aa8c372966e8a4f6745e36db8e1
 > * https://hg.mozilla.org/releases/mozilla-esr78/rev/84e39acf7cdffb444589f73d4c6ece687ef66ad0
 > * https://hg.mozilla.org/releases/mozilla-esr78/rev/0dac34b853c6879d421456128afa3c4a5a4e86ff
+> * https://hg.mozilla.org/releases/mozilla-esr78/rev/ffc0618e5350338385794ded6e04bd3a295536ea (Test only)
+> * https://hg.mozilla.org/releases/mozilla-esr78/rev/410f1560869ba12b9bf733cb378d2e0e4c3da96b (Test only)
+> * https://hg.mozilla.org/releases/mozilla-esr78/rev/f326cd8f9f19a8f3b5edf9d6838fdce5b02d9c64 (Amends code that doesn't exist)
+> * https://hg.mozilla.org/releases/mozilla-esr78/rev/0c2865c2251ac8cba28d84c1165638fb0bd95c5f (Amends code that doesn't exist)
+> * https://hg.mozilla.org/releases/mozilla-esr78/rev/b527fc1610192d2d16d08c843734e2d7c1bac665 (Code does not exist)
+> * https://hg.mozilla.org/releases/mozilla-esr78/rev/80e97d09f4228dd90ef55ae0bc430df51702919d (No remote settings)
