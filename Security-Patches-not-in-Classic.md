@@ -108,3 +108,7 @@ Patches not applied from ESR68 onward
 > * https://hg.mozilla.org/releases/mozilla-esr78/rev/0c2865c2251ac8cba28d84c1165638fb0bd95c5f (Amends code that doesn't exist)
 > * https://hg.mozilla.org/releases/mozilla-esr78/rev/b527fc1610192d2d16d08c843734e2d7c1bac665 (Code does not exist)
 > * https://hg.mozilla.org/releases/mozilla-esr78/rev/80e97d09f4228dd90ef55ae0bc430df51702919d (No remote settings)
+> * https://hg.mozilla.org/releases/mozilla-esr78/rev/fbc70bf645341fc25848c39d7b48baa68714fb28 (Code does not exist)
+> * https://hg.mozilla.org/releases/mozilla-esr78/rev/36bca8ad92bd909da489c12bed53b162d5000640 (Requires nsIURIMutator)
+> * https://hg.mozilla.org/releases/mozilla-esr78/rev/17211c48aea7faa406234fb08bd90b73ad4e7537
+> * https://hg.mozilla.org/releases/mozilla-esr78/rev/3d3d5640bfac60507d42648dc4d9c20e9e0f84a8 (Requires MOXAccessible)
