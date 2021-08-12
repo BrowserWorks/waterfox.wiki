@@ -116,4 +116,4 @@ Patches not applied from ESR68 onward
 > * https://hg.mozilla.org/releases/mozilla-esr78/rev/c3427a79e7df1e101163eefbfbb49a76480a967d
 > * https://hg.mozilla.org/releases/mozilla-esr78/rev/0d35cd18cdd357fb07e511ea5b922d95bdd3f812 (Code does not exist)
 > * https://hg.mozilla.org/releases/mozilla-esr78/rev/65d51d00fb9ec78db97ab18efd68fcc3e73f2877
-> * https://hg.mozilla.org/releases/mozilla-esr78/rev/7d8548789b6c540da86256a96c81cdfe25ae2130 (Code does not exist)
+> * https://hg.mozilla.org/releases/mozilla-esr78/rev/7d8548789b6c540da86256a96c81cdfe25ae2130 (Requires refactoring)
