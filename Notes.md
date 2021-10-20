@@ -10,8 +10,8 @@
 After commit [274e767c24ed1](https://github.com/MrAlex94/Waterfox/commit/274e767c24ed1af7d56a7088490817040e3cb39d), you can test an update by doing the following in the browser console 
 ```
 Services.prefs.getDefaultBranch(null).setCharPref("app.update.url.override", "https://aus.waterfox.net/update/staging/Windows_NT_x86_64/update.xml")
-Services.prefs.getDefaultBranch(null).setCharPref("app.update.url.override", "https://aus.waterfox.net/update/test/Darwin/update.xml")
-Services.prefs.getDefaultBranch(null).setCharPref("app.update.url.override", "https://aus.waterfox.net/update/test/Linux/update.xml")
+Services.prefs.getDefaultBranch(null).setCharPref("app.update.url.override", "https://aus.waterfox.net/update/test/Darwin_x86_64/update.xml")
+Services.prefs.getDefaultBranch(null).setCharPref("app.update.url.override", "https://aus.waterfox.net/update/test/Linux_x86_64/update.xml")
 ```
 
 For classic:
