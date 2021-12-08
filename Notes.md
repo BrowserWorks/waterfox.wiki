@@ -11,6 +11,7 @@ After commit [274e767c24ed1](https://github.com/MrAlex94/Waterfox/commit/274e767
 ```
 Services.prefs.getDefaultBranch(null).setCharPref("app.update.url.override", "https://aus.waterfox.net/update/staging/WINNT_x86_64/update.xml")
 Services.prefs.getDefaultBranch(null).setCharPref("app.update.url.override", "https://aus.waterfox.net/update/staging/Darwin_x86_64/update.xml")
+Services.prefs.getDefaultBranch(null).setCharPref("app.update.url.override", "https://aus.waterfox.net/update/staging/Darwin_aarch64/update.xml")
 Services.prefs.getDefaultBranch(null).setCharPref("app.update.url.override", "https://aus.waterfox.net/update/staging/Linux_x86_64/update.xml")
 ```
 
