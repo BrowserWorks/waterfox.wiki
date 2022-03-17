@@ -1,3 +1,17 @@
+# Waterfox G4 - FAQ (In Progress)
+**How to run Waterfox on Linux distro (using official tarball)**
+* Go to https://github.com/WaterfoxCo/Waterfox/releases/latest/ and download `waterfox-${version}.en-US.linux-x86_64.tar.bz2`. 
+* Open a terminal and extract the files: `tar -xzf waterfox-${version}.en-US.linux-x86_64.tar.bz2`
+* Run the Waterfox binary: `./path/to/extracted/files/waterfox`
+
+**Connecting to public WiFi networks not working**
+* If you are attempting to connect to a public WiFi network that is behind a [captive portal service](https://en.wikipedia.org/wiki/Captive_portal), and the portal is never displaying:
+* Go to `about:config`, accept the warning if this displays.
+* Search for `network.captive-portal-service.enabled`.
+* Set the value to `true`.
+* Attempt to connect to the network again.
+
+
 # Waterfox 68 Add-ons
 
 The Thunderbird team have put [_**a lot of effort**_](https://developer.thunderbird.net/add-ons/upgrading-add-ons-for-tb68) into maintaining support for overlay and bootstrap extensions and have done an incredible job. Waterfox uses that code to enable the same support. This page uses documentation (modified to suit Waterfox) from Thunderbird to list changes made since the Quantum project and how to update older legacy extensions to work in the upcoming version of Waterfox.
